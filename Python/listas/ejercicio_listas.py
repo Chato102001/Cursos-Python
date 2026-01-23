@@ -3,11 +3,11 @@ asignaturas = []
 while True:
     materia = input("Ingresa las materias: ")
    
-    if materia.lower() == "salir" or " ":
+    if materia.lower() == "salir":
         break
     
     asignaturas.append(materia)
     print(f"{materia} ha sido agregado.")
     
 
-print(f"Las materias que veo son: {asignaturas}")
+print(f"Veo {len(asignaturas)} materias, y son: {asignaturas}")
